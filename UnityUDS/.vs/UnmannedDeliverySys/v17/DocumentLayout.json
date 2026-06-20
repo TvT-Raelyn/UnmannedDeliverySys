@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\Unity\\EX\\UnmannedDeliverySys\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{35862002-C594-C92B-BD4C-1D7418F485DA}|Assembly-CSharp.csproj|g:\\unity\\ex\\unmanneddeliverysys\\assets\\scripts\\common\\globalconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35862002-C594-C92B-BD4C-1D7418F485DA}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\common\\globalconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35862002-C594-C92B-BD4C-1D7418F485DA}|Assembly-CSharp.csproj|G:\\Unity\\EX\\UnmannedDeliverySys\\assets\\scripts\\common\\nodetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35862002-C594-C92B-BD4C-1D7418F485DA}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\common\\nodetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35862002-C594-C92B-BD4C-1D7418F485DA}|Assembly-CSharp.csproj|g:\\unity\\ex\\unmanneddeliverysys\\assets\\scripts\\common\\commondata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35862002-C594-C92B-BD4C-1D7418F485DA}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\common\\commondata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GlobalConfig.cs",
+              "DocumentMoniker": "G:\\Unity\\EX\\UnmannedDeliverySys\\Assets\\Scripts\\Common\\GlobalConfig.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Common\\GlobalConfig.cs",
+              "ToolTip": "G:\\Unity\\EX\\UnmannedDeliverySys\\Assets\\Scripts\\Common\\GlobalConfig.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Common\\GlobalConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T03:53:35.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CommonData.cs",
+              "DocumentMoniker": "G:\\Unity\\EX\\UnmannedDeliverySys\\Assets\\Scripts\\Common\\CommonData.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Common\\CommonData.cs",
+              "ToolTip": "G:\\Unity\\EX\\UnmannedDeliverySys\\Assets\\Scripts\\Common\\CommonData.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Common\\CommonData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T03:52:53.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NodeType.cs",
+              "DocumentMoniker": "G:\\Unity\\EX\\UnmannedDeliverySys\\Assets\\Scripts\\Common\\NodeType.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Common\\NodeType.cs",
+              "ToolTip": "G:\\Unity\\EX\\UnmannedDeliverySys\\Assets\\Scripts\\Common\\NodeType.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Common\\NodeType.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-05T03:47:11.466Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
